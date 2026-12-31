@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eric</title>
+<meta name="description" content="Eric, computer science student at the University of Washington. Projects in web apps, wildfire modelling, simulation and Minecraft mods.">
+<style>
+:root{color-scheme:dark;--ground:#0c3033;--ink:#f6ead9;--soft:#b9cbc4;--line:#2b5254;--hot:#ff8a66}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ground);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif}
+a{color:inherit;text-underline-offset:4px;text-decoration-color:var(--hot)}
+a:hover{color:var(--hot)}
+a:focus-visible{outline:3px solid var(--hot);outline-offset:4px}
+header{background:#f8bd98;color:#14282b}
+.wrap{max-width:1120px;margin:auto;padding-inline:max(20px,4vw)}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;padding-block:14px}
+nav a{padding-block:8px}
+header a:hover{color:#8c2412}
+header a:focus-visible{outline-color:#14282b}
+h1{font-size:clamp(44px,8vw,84px);line-height:1;letter-spacing:-.04em;margin:clamp(24px,5vw,64px) 0 16px}
+header p{font-size:clamp(18px,2.2vw,22px);line-height:1.4;max-width:34em;margin:0}
+header svg{display:block;width:100%;height:clamp(230px,38vw,480px)}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.1;letter-spacing:-.02em;margin:clamp(40px,6vw,72px) 0 24px}
+article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:8px 40px;padding-block:28px;border-top:1px solid var(--line)}
+h3{font-size:24px;line-height:1.2;margin:0}
+article p{margin:0 0 10px;max-width:62ch}
+figure{grid-column:1/-1;margin:16px 0 0}
+video{display:block;width:100%;height:auto;aspect-ratio:8/5;border-radius:8px;background:#14282b}
+figcaption{color:var(--soft);font-size:15px;margin-top:10px}
+.role{color:var(--soft);font-size:15px;margin-top:6px}
+footer{border-top:1px solid var(--line);margin-top:48px;padding-block:8px 48px}
+footer a{display:inline-block;padding-block:8px;margin-right:24px}
+@media(max-width:640px){article{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main"><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a><a href="index.html">Plain version</a></nav>
+    <h1>Eric</h1>
+    <p>I study computer science at the University of Washington and build software for students, clinicians and emergency planners. And sometimes for Minecraft.</p>
+  </div>
+  <!-- Each object stands for a project: ring = Ochemania, fire and satellite = Ignopticon, block house = Everything Cubed, wind = Airweb -->
+  <svg viewBox="0 0 1440 480" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f8bd98"/><stop offset="1" stop-color="#fbe3bd"/></linearGradient>
+      <linearGradient id="far" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c98d83"/><stop offset="1" stop-color="#e3b09a"/></linearGradient>
+    </defs>
+    <path fill="url(#sky)" d="M0 0h1440v480H0z"/>
+    <g fill="none" stroke="#fff3dc" stroke-width="4" stroke-linecap="round"><path d="M330 100c90-30 150 24 240 0s120-20 170-6M420 140c70-18 110 14 180 0M1010 170c70-24 130 18 210-4"/></g>
+    <g fill="none" stroke="#d9432a" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"><path d="m860 52 75 43v87l-75 43-75-43V95z"/><path d="m860 80 50 29M910 168l-50 29M810 109v59"/></g>
+    <g transform="rotate(-18 520 50)" fill="#23565a"><path d="M505 36h30v28h-30zM440 40h54v20h-54zM546 40h54v20h-54z"/><path d="M494 48h52v4h-52z"/></g>
+    <path fill="url(#far)" d="M0 300c90-20 130-70 210-90 60 10 90 60 160 70 90-10 150-110 240-150 70 40 110 120 190 140 90-6 130-50 210-60 80 14 130 70 210 70 80-8 140-60 220-70v270H0z"/>
+    <path fill="#fff3dc" d="M610 130c22 13 40 30 55 50l-19-2-20 22-24-22-32 14c14-22 26-46 40-62z"/>
+    <path fill="#4d8480" d="M0 350c120-50 220-50 340-10s230 40 350-6 250-50 370-8 250 30 380-20v174H0z"/>
+    <g><path fill="#d9432a" d="M1040 330c-8-34 22-44 18-80 26 18 24 40 32 50 6-10 6-18 4-26 24 20 30 40 22 58z"/><path fill="#ffd27a" d="M1060 332c-4-18 12-26 14-42 16 14 24 28 18 44z"/></g>
+    <path fill="#23565a" d="M0 400c160-50 300-20 450 0s300 0 460-26 330-20 530 26v80H0z"/>
+    <g><path fill="#b06a45" d="M590 330h120v90H590z"/><path fill="#8a4c33" d="M670 330h40v90h-40z"/><path fill="#14282b" d="M570 310h160v20H570zM590 290h120v20H590zM610 270h80v20h-80z"/><path fill="#ffd27a" d="M606 350h24v24h-24z"/><path fill="#14282b" d="M640 370h24v50h-24z"/><path fill="#6b3d2c" d="M762 380h16v40h-16z"/><path fill="#14282b" d="M740 330h60v50h-60zM754 312h32v18h-32z"/></g>
+    <path fill="#0c3033" d="M0 440c200-40 380-30 620-22s520-30 820 12v50H0z"/>
+  </svg>
+</header>
+
+<main class="wrap">
+  <h2 id="projects">Projects</h2>
+
+  <article>
+    <div><h3>ShanghanTCM Evidence</h3><p class="role">Sole engineer, for Ma’s Acupuncture Clinic</p></div>
+    <div><p>A bilingual reference tool for Traditional Chinese Medicine practitioners. Ask in Chinese, English or pinyin and it answers from the classical text, naming the lines it used.</p>
+    <a href="https://tcmspring.com">tcmspring.com</a></div>
+  </article>
+  <article>
+    <div><h3>Ignopticon</h3><p class="role">Primary developer, four-person team</p></div>
+    <div><p>Forecasts where a wildfire will spread over the next 12 hours, using satellite detections and a physics-based fire simulator, and shows it on a globe. Built for NASA Space Apps.</p>
+    <a href="https://ignopticon.earth">ignopticon.earth</a> &nbsp; <a href="https://github.com/scholar-e/Ignopticon">Ignopticon source</a></div>
+    <figure><video controls muted playsinline preload="none" width="1280" height="800" poster="media/ignopticon.jpg" src="media/ignopticon.mp4" aria-label="Ignopticon demo: stepping through a 12-hour wildfire forecast"></video>
+    <figcaption>The Border 2 fire on August 14, 2026: the forecast at 3, 6 and 12 hours, then the perimeter actually observed. It predicted 629 acres of growth; 455 were observed. Experimental research, not for safety decisions. Imagery: <a href="https://s2maps.eu">Sentinel-2 cloudless</a> by EOX, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> (contains modified Copernicus Sentinel data 2024).</figcaption></figure>
+  </article>
+  <article>
+    <div><h3>Ochemania</h3><p class="role">Full-stack developer, two-person team</p></div>
+    <div><p>Learn organic chemistry by drawing it. Guided lessons and practice that check your structures and IUPAC names on your own device, even offline.</p>
+    <a href="https://ochemania.com">ochemania.com</a></div>
+    <figure><video controls muted playsinline preload="none" width="1280" height="800" poster="media/ochemania.jpg" src="media/ochemania.mp4" aria-label="Ochemania demo: drawing a molecule, reading its name and rotating it in 3D"></video>
+    <figcaption>The IUPAC name updates with each bond, from butane to 4-methylpentan-1-ol, then the molecule opens in 3D.</figcaption></figure>
+  </article>
+  <article>
+    <div><h3>Everything Cubed</h3><p class="role">Team project; I worked on 3D reconstruction, object detection and furniture</p></div>
+    <div><p>Turns photos or a phone scan of a real room into a Minecraft build, with working doors, beds and lights.</p>
+    <a href="https://github.com/at7064/everything_cubed">Everything Cubed source</a></div>
+  </article>
+  <article>
+    <div><h3>VoiceInject</h3><p class="role">Lead developer, with two contributors</p></div>
+    <div><p>A Minecraft mod that turns speech into chat messages without interrupting play. Speech recognition runs on the player’s own computer.</p>
+    <a href="https://github.com/scholar-e/voiceinject">VoiceInject source</a> &nbsp; <a href="https://modrinth.com/mod/voiceinject">VoiceInject on Modrinth</a></div>
+  </article>
+  <article>
+    <div><h3>Airweb</h3><p class="role">Personal project</p></div>
+    <div><p>A 3D wind tunnel in the browser. Drop in a model and watch air flow around it, simulated live on the graphics card with WebGPU.</p></div>
+  </article>
+
+  <h2 id="about">About</h2>
+  <p>I’m a sophomore in the Allen School, graduating in 2029, and I’m looking for a software engineering internship for summer 2027. Before university I founded Dao Speaks, a public speaking club that has served more than 130 children.</p>
+</main>
+
+<footer id="contact" class="wrap">
+  <h2>Contact</h2>
+  <a href="mailto:erer3001@gmail.com">erer3001@gmail.com</a><a href="https://github.com/scholar-e">GitHub</a>
+</footer>
+</body>
+</html>
